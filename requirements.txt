@@ -1,1 +1,1 @@
-python-telegram-bot==20.7
+github.com/houcinemeds27-jpg/Sayah-bot/edit/main/requirements.txt
